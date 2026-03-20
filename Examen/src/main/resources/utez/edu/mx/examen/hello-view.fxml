@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" prefHeight="326.0" prefWidth="376.0" spacing="20.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12" fx:controller="utez.edu.mx.examen.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <Pane prefHeight="309.0" prefWidth="363.0">
+      <children>
+         <TextField fx:id="txtNumero1" layoutX="14.0" layoutY="20.0" prefHeight="17.0" prefWidth="114.0" />
+         <TextField fx:id="lblNumero2" layoutX="180.0" layoutY="20.0" prefHeight="17.0" prefWidth="142.0" />
+          <Button layoutY="210.0" onAction="#onCirculoClick" prefHeight="25.0" prefWidth="101.0" text="mostrar circulo" textFill="#bc1b1b">
+            <font>
+               <Font name="Bodoni MT" size="13.0" />
+            </font>
+         </Button>
+         <Button layoutX="107.0" layoutY="212.0" mnemonicParsing="false" onAction="#onRectanguloClick" prefHeight="22.0" prefWidth="123.0" text="mostrar recatangulo" textFill="#d71d1d">
+            <font>
+               <Font name="Berlin Sans FB" size="12.0" />
+            </font>
+         </Button>
+         <Button layoutX="230.0" layoutY="212.0" mnemonicParsing="false" onAction="#onCuadradoClick" prefHeight="22.0" prefWidth="114.0" text=" mostrar cuadrado" textFill="#c93131">
+            <font>
+               <Font name="Bell MT" size="12.0" />
+            </font>
+         </Button>
+         <Circle fx:id="Circulo" fill="#323639" layoutX="57.0" layoutY="155.0" radius="37.0" stroke="BLACK" strokeType="INSIDE" visible="false" />
+         <Rectangle fx:id="Rectangulo" arcHeight="5.0" arcWidth="5.0" fill="#1a1b1b" height="90.0" layoutX="122.0" layoutY="110.0" stroke="BLACK" strokeType="INSIDE" visible="false" width="74.0" />
+         <Rectangle fx:id="Cuadrado" arcHeight="5.0" arcWidth="5.0" fill="#202122" height="66.0" layoutX="251.0" layoutY="125.0" stroke="BLACK" strokeType="INSIDE" visible="false" width="66.0" />
+         <Label fx:id="txtArea" layoutX="139.0" layoutY="57.0" prefHeight="12.0" prefWidth="41.0" text="Area">
+            <font>
+               <Font name="Britannic Bold" size="12.0" />
+            </font>
+         </Label>
+      </children>
+   </Pane>
+
+    <Label fx:id="welcomeText" />
+</VBox>
